@@ -1,0 +1,123 @@
+{
+    "Invoice": {
+        "InvoiceHeader": {
+            "InvoiceNumber": "PDN102487",
+            "GovernmentDocumentNumber": "9bad7d31-0a9a-f111-8072-7ced8d7a6d6d",
+            "TransactionType": "00000000",
+            "InvoicePurposeCoded": "O",
+            "InvoiceIssueDate": "2026-07-27T11:06:41",
+            "InvoiceDueDate": "2026-07-24",
+            "TaxPointDate": "2026-07-24",
+            "InvoiceCurrencyCoded": "AED",
+            "TaxCurrencyCoded": "AED",
+            "TaxExchangeRate": {
+                "CalculationRate": 1.0
+            },
+            "PayeeFinancialAccount": {
+                "AccountID": "AE8203300019100644554",
+                "AccountName": "Direct Deals General Trading LLC",
+                "BranchID": "BOMLAEAD"
+            }
+        },
+        "InvoiceParty": {
+            "SellerParty": {
+                "TaxID": "100610741900003",
+                "UBLEndpoint": {
+                    "EndpointID": "1006107419",
+                    "SchemeID": "0235"
+                },
+                "RegisteredName": "Direct Deals General Trading LLC",
+                "Street": "Office 1006, City Tower 2 Bldg, Sheikh Zayed Road, Dubai Trade Center 1",
+                "City": "Dubai",
+                "PostalCode": "82784",
+                "State": "DXB",
+                "Country": "AE",
+                "ContactName": "Direct Deals General Trading LLC"
+            },
+            "BuyerParty": {
+                "TaxID": "698547854936542",
+                "UBLEndpoint": {
+                    "EndpointID": "6985478549",
+                    "SchemeID": "0235"
+                },
+                "RegisteredName": "RAKAN ABU SHAEIRAH",
+                "Street": "SEAH SHUAIB 2 AL HABTOOR DIC",
+                "City": "DUBAI",
+                "PostalCode": "0000",
+                "State": "DXB",
+                "Country": "AE"
+            }
+        },
+        "InvoiceDetail": {
+            "Item": [
+                {
+                    "ItemNum": 1,
+                    "Name": "Iris Chronograph Watch ËÇô Deep Blue",
+                    "QuantityValue": 1.0,
+                    "UnitOfMeasure": "SET",
+                    "UnitPriceValue": 3927.6,
+                    "MonetaryUnitOfMeasureBase": 1,
+                    "MonetaryNetValue": 3927.6,
+                    "MonetaryGrossValue": 4123.98,
+                    "TaxAmount": 196.38,
+                    "TaxCategoryCoded": "S",
+                    "TaxPercent": 5.0,
+                    "ItemCategory": "G",
+                    "SellerItemID": "1111500037",
+                    "HarmonisedSystemID": "1111500037",
+                    "AllowancesAndCharges": {
+                        "Item": [
+                            {
+                                "ModificationTypeCode": false,
+                                "MonetaryNetAmountChange": 0.0,
+                                "MonetaryNetBaseAmount": 3927.6
+                            }
+                        ]
+                    }
+                },
+                {
+                    "ItemNum": 2,
+                    "Name": "Control Account - Opening Balance",
+                    "QuantityValue": 1.0,
+                    "UnitOfMeasure": "C62",
+                    "UnitPriceValue": 41.9,
+                    "MonetaryUnitOfMeasureBase": 1,
+                    "MonetaryNetValue": 41.9,
+                    "MonetaryGrossValue": 44.0,
+                    "TaxAmount": 2.1,
+                    "TaxCategoryCoded": "S",
+                    "TaxPercent": 5.0,
+                    "ItemCategory": "S",
+                    "AllowancesAndCharges": {
+                        "Item": [
+                            {
+                                "ModificationTypeCode": false,
+                                "MonetaryNetAmountChange": 0.0,
+                                "MonetaryNetBaseAmount": 41.9
+                            }
+                        ]
+                    }
+                }
+            ]
+        },
+        "InvoiceSummary": {
+            "LinesNetValue": 3969.5,
+            "NetValue": 3969.5,
+            "TaxValue": 198.48,
+            "GrossValue": 4167.98,
+            "AmountPayable": 4167.98,
+            "TaxIndicator": false,
+            "TaxSummary": {
+                "Tax": [
+                    {
+                        "TaxableAmount": 3969.5,
+                        "TaxAmount": 198.48,
+                        "TaxCategoryCoded": "",
+                        "TaxPercent": 5.0,
+                        "TaxCurrencyCoded": "AED"
+                    }
+                ]
+            }
+        }
+    }
+}
